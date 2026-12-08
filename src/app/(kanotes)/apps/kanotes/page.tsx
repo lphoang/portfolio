@@ -194,8 +194,8 @@ export default function KanotesPage() {
             </ul>
             <p className="k-note">
               <T
-                vi="Giờ không ghi sáng hay tối thì Kapy chọn giờ gần nhất sắp tới. Sự kiện vào lịch “Kanotes” riêng; ghi chú ở lại trong Kanotes và tự dọn sau số ngày bạn chọn."
-                en="When a time doesn't say morning or evening, Kapy picks the one that comes sooner. Events go to their own “Kanotes” calendar; notes stay in Kanotes and tidy themselves up after the days you choose."
+                vi="Giờ không ghi sáng hay tối thì Kapy chọn giờ gần nhất sắp tới. Sự kiện vào lịch bạn chọn (mặc định là lịch “Kanotes” riêng); ghi chú ở lại trong Kanotes và tự dọn sau số ngày bạn chọn."
+                en="When a time doesn't say morning or evening, Kapy picks the one that comes sooner. Events go to the calendar you choose (their own “Kanotes” calendar by default); notes stay in Kanotes and tidy themselves up after the days you choose."
               />
             </p>
           </div>
