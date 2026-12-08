@@ -155,8 +155,8 @@ export default function KanotesPage() {
                   <T vi="Bạn kiểm tra rồi lưu" en="You check it and save" />
                 </strong>
                 <T
-                  vi="vào lịch “Kanotes”, nhắc trước 30 phút"
-                  en="to the “Kanotes” calendar, with a reminder"
+                  vi="vào lịch “Kanotes” hoặc Google Calendar, nhắc trước 30 phút"
+                  en="to the “Kanotes” calendar or Google Calendar, with a reminder"
                 />
               </p>
             </div>

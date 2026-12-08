@@ -41,10 +41,10 @@ const english: Part[] = [
   {
     heading: 'What is kept, and where',
     list: [
-      'Saved events go to a calendar called “Kanotes” on your phone. Kanotes only changes or deletes events in that calendar.',
-      'Saved notes and settings are stored in Kanotes on your phone.',
+      'Saved events go to the calendar you choose in Kanotes’ settings: by default a calendar called “Kanotes” that stays on your phone, or another calendar on your phone, such as your Google Calendar. Your Google account syncs events in a Google calendar like any other event. Kanotes only changes or deletes events it made.',
+      'Saved notes, favorites and settings are stored in Kanotes on your phone.',
       'Nothing you save is uploaded or backed up by Kanotes, and nothing is moved to a new phone.',
-      'Kanotes deletes or archives old items after the number of days you choose. Uninstalling Kanotes deletes its notes and settings. Events in the “Kanotes” calendar can be deleted in Kanotes or your calendar app.',
+      'Kanotes deletes or archives old items after the number of days you choose. Cleanup only deletes events in the “Kanotes” calendar; events in your other calendars stay there. Uninstalling Kanotes deletes its notes, favorites and settings. Events in the “Kanotes” calendar can be deleted in Kanotes or your calendar app.',
       'If you subscribe to Kanotes Cloud, Kanotes counts how many cloud reads you’ve used this month. The count stays on your phone.'
     ]
   },
@@ -66,7 +66,7 @@ const english: Part[] = [
   {
     heading: 'Permissions',
     list: [
-      'Calendar: to add events to, and remove them from, its own “Kanotes” calendar.',
+      'Calendar: to list your calendars, and to add events to, and remove them from, the calendar you choose.',
       'Screen capture and digital assistant: only to read the screen when you ask, as described above.',
       'Internet: to download the Gemma model once, and for Kanotes Cloud.',
       'Foreground services: to keep a screenshot read or the Gemma download running while it happens. Android may show this as a notification.'
@@ -109,10 +109,10 @@ const vietnamese: Part[] = [
   {
     heading: 'Giữ lại những gì, và ở đâu',
     list: [
-      'Sự kiện đã lưu nằm trong lịch “Kanotes” trên điện thoại. Kanotes chỉ sửa hoặc xóa sự kiện trong lịch đó.',
-      'Ghi chú đã lưu và cài đặt nằm trong Kanotes trên điện thoại.',
+      'Sự kiện đã lưu nằm trong lịch bạn chọn trong cài đặt của Kanotes: mặc định là lịch “Kanotes” chỉ có trên điện thoại, hoặc một lịch khác trên điện thoại như Google Calendar. Tài khoản Google đồng bộ sự kiện trong lịch Google như mọi sự kiện khác. Kanotes chỉ sửa hoặc xóa sự kiện do Kanotes tạo.',
+      'Ghi chú đã lưu, mục yêu thích và cài đặt nằm trong Kanotes trên điện thoại.',
       'Kanotes không tải lên, không sao lưu những gì bạn lưu, và không chuyển chúng sang điện thoại mới.',
-      'Kanotes tự xóa hoặc lưu trữ mục cũ sau số ngày bạn chọn. Gỡ Kanotes sẽ xóa ghi chú và cài đặt của ứng dụng. Sự kiện trong lịch “Kanotes” có thể xóa trong Kanotes hoặc ứng dụng lịch.',
+      'Kanotes tự xóa hoặc lưu trữ mục cũ sau số ngày bạn chọn. Khi dọn dẹp, Kanotes chỉ xóa sự kiện trong lịch “Kanotes”; sự kiện trong các lịch khác vẫn được giữ nguyên. Gỡ Kanotes sẽ xóa ghi chú, mục yêu thích và cài đặt của ứng dụng. Sự kiện trong lịch “Kanotes” có thể xóa trong Kanotes hoặc ứng dụng lịch.',
       'Nếu bạn đăng ký Kanotes Cloud, Kanotes đếm số lượt đọc trên đám mây đã dùng trong tháng. Con số này chỉ nằm trên điện thoại.'
     ]
   },
@@ -134,7 +134,7 @@ const vietnamese: Part[] = [
   {
     heading: 'Quyền truy cập',
     list: [
-      'Lịch: để thêm và xóa sự kiện trong lịch “Kanotes” riêng của ứng dụng.',
+      'Lịch: để xem danh sách lịch của bạn, và thêm hoặc xóa sự kiện trong lịch bạn chọn.',
       'Chụp màn hình và trợ lý kỹ thuật số: chỉ để đọc màn hình khi bạn yêu cầu, như trên.',
       'Internet: để tải mô hình Gemma một lần, và cho Kanotes Cloud.',
       'Dịch vụ chạy nền: để việc đọc ảnh chụp màn hình hoặc tải mô hình Gemma tiếp tục khi đang diễn ra. Android có thể hiện việc này thành một thông báo.'
@@ -162,7 +162,7 @@ export default function KanotesPrivacyPage() {
           />
         </h1>
         <p className="k-policy-date">
-          <T vi="Có hiệu lực từ 17/11/2026" en="Effective 17 November 2026" />
+          <T vi="Có hiệu lực từ 08/12/2026" en="Effective 8 December 2026" />
         </p>
         <p className="k-text">
           <T
