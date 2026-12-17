@@ -60,7 +60,7 @@ export default function KanotesPage() {
             </h1>
             <p className="k-lede">
               <T
-                vi="Tin nhắn hẹn cà phê, email báo lịch họp, trang web có ngày sự kiện… Giữ phím bên, Kapy đọc màn hình và đưa bạn một sự kiện lịch hoặc ghi chú đã điền sẵn."
+                vi="Tin nhắn hẹn cà phê, email báo lịch họp, trang web có ngày sự kiện… Giữ phím cạnh, Kapy đọc màn hình và đưa bạn một sự kiện lịch hoặc ghi chú đã điền sẵn."
                 en="A chat about coffee, an email about a meeting, a web page with a date… Hold the side button, and Kapy reads the screen and hands you a calendar event or a note, already filled in."
               />
             </p>
@@ -97,7 +97,7 @@ export default function KanotesPage() {
           </h2>
           <p className="k-text">
             <T
-              vi="Giữ phím bên trên bất kỳ màn hình nào. Hoặc chia sẻ chữ hay ảnh vào Kanotes, dùng ô Cài đặt nhanh, hay chạm tiện ích để đọc chữ vừa sao chép."
+              vi="Giữ phím cạnh trên bất kỳ màn hình nào. Hoặc chia sẻ chữ hay ảnh vào Kanotes, dùng ô Cài đặt nhanh, hay chạm tiện ích để đọc chữ vừa sao chép."
               en="Hold the side button on any screen. Or share text or an image to Kanotes, use the Quick Settings tile, or tap the widget to read what you just copied."
             />
           </p>

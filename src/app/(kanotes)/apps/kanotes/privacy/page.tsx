@@ -89,7 +89,7 @@ const vietnamese: Part[] = [
     heading: 'Kanotes đọc gì, và khi nào',
     intro: 'Kanotes chỉ đọc khi bạn yêu cầu:',
     list: [
-      'Phím bên: khi Kanotes là trợ lý kỹ thuật số và bạn giữ phím bên, Android đưa cho Kanotes chữ và ảnh chụp của màn hình đang mở.',
+      'Phím cạnh: khi Kanotes là trợ lý kỹ thuật số và bạn giữ phím cạnh, Android đưa cho Kanotes chữ và ảnh chụp của màn hình đang mở.',
       'Ô Cài đặt nhanh: Android hỏi bạn trước, rồi đưa cho Kanotes một ảnh chụp màn hình.',
       'Chia sẻ: chữ hoặc ảnh bạn chia sẻ vào Kanotes từ ứng dụng khác.',
       'Tiện ích: chữ bạn vừa sao chép, khi bạn chạm vào tiện ích.',
