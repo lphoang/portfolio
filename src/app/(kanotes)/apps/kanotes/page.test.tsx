@@ -66,10 +66,8 @@ test('the privacy policy shows one language at a time and links back to Kanotes'
   expect(policy).not.toContain('section-label')
 })
 
-test('visitors always download the newest signed APK from GitHub releases', () => {
-  const apk =
-    'https://github.com/lphoang/kanotes/releases/latest/download/kanotes.apk'
-  expect(html).toContain(`href="${apk}"`)
-  expect(html).toContain('Download the APK')
-  expect(html).toContain('Tải tệp APK')
+test('the page offers Kanotes only through Google Play, with no APK download', () => {
+  expect(html).not.toContain('kanotes.apk')
+  expect(html).not.toContain('github.com/lphoang/kanotes')
+  expect(html).not.toContain('Download the APK')
 })
