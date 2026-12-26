@@ -2,7 +2,7 @@
 export type AppInfo = {
   name: string
   blurb: string
-  status: 'Coming soon'
+  status: 'Coming soon' | 'On Google Play'
   href?: string
 }
 
@@ -11,8 +11,8 @@ export const apps: AppInfo[] = [
     name: 'Kanotes',
     blurb:
       'An Android app: hold the side button and Kapy, a little capybara, turns any screen into a calendar event or a note. Made for Vietnamese chats first, and it reads on your phone.',
-    status: 'Coming soon',
-    href: '/apps/kanotes'
+    status: 'On Google Play',
+    href: 'https://kanotes.leph.dev'
   },
   {
     name: '2Eat',

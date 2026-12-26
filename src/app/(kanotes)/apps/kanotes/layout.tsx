@@ -15,8 +15,9 @@ const nunito = Nunito({
 export const metadata: Metadata = {
   title: { absolute: 'Kanotes: notes from any screen' },
   description:
-    'Hold the side button and Kapy turns any screen into an event or a note. Coming soon to Google Play.',
-  icons: { icon: '/apps/kanotes/kapy.svg' }
+    'Hold the side button and Kapy turns any screen into an event or a note. Free on Google Play.',
+  icons: { icon: '/apps/kanotes/kapy.svg' },
+  alternates: { canonical: 'https://kanotes.leph.dev' }
 }
 
 // The language is picked before paint by the script in the root layout

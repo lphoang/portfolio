@@ -301,8 +301,8 @@ export default function KanotesPage() {
           />
           <h2 className="k-h2">
             <T
-              vi="Kapy sắp có mặt trên Google Play"
-              en="Kapy is on its way to Google Play"
+              vi="Kapy đã có mặt trên Google Play"
+              en="Kapy is on Google Play"
             />
           </h2>
           <StoreBadge center />
@@ -310,7 +310,7 @@ export default function KanotesPage() {
       </section>
 
       <footer className="k-foot k-band">
-        <Link href="/apps" className="k-back">
+        <Link href="https://leph.dev/apps" className="k-back">
           <Icon name="arrowLeft" size={18} />
           <T vi="Ứng dụng của tôi" en="My apps" />
         </Link>

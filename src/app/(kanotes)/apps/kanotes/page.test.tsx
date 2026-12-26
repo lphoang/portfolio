@@ -9,8 +9,8 @@ const html = renderToStaticMarkup(<KanotesPage />)
 
 test('Kanotes is one of my apps and its card opens its own page', () => {
   const kanotes = apps.find(app => app.name === 'Kanotes')
-  expect(kanotes?.href).toBe('/apps/kanotes')
-  expect(kanotes?.status).toBe('Coming soon')
+  expect(kanotes?.href).toBe('https://kanotes.leph.dev')
+  expect(kanotes?.status).toBe('On Google Play')
 })
 
 test('both languages tell the same hero', () => {
@@ -22,17 +22,14 @@ test('both languages tell the same hero', () => {
   )
 })
 
-test('"Coming soon" sits above the Google Play button, in both languages', () => {
-  expect(html.indexOf('Sắp ra mắt')).toBeGreaterThan(-1)
-  expect(html.indexOf('Tải trên Google Play')).toBeGreaterThan(
-    html.indexOf('Sắp ra mắt')
-  )
-  expect(html.indexOf('Get it on Google Play')).toBeGreaterThan(
-    html.indexOf('Coming soon')
-  )
-  // Not on sale yet, so the button goes nowhere.
-  expect(html).toMatch(/aria-disabled="true"[^>]*>[\s\S]*Google Play/)
-  expect(html).not.toContain('play.google.com')
+test('the Google Play button opens Kanotes on Google Play, in both languages', () => {
+  const play = 'https://play.google.com/store/apps/details?id=app.kanotes'
+  expect(html).toContain(`href="${play}"`)
+  expect(html).toContain('Tải trên Google Play')
+  expect(html).toContain('Get it on Google Play')
+  expect(html).not.toContain('Coming soon')
+  expect(html).not.toContain('Sắp ra mắt')
+  expect(html).not.toContain('aria-disabled')
 })
 
 test('each language shows its own screenshots', () => {
@@ -45,8 +42,8 @@ test('each language shows its own screenshots', () => {
 test('the page links the privacy policy and ends with one back button to my apps', () => {
   expect(html).toContain('href="/apps/kanotes/privacy"')
   const links = [...html.matchAll(/<a [^>]*href="([^"]+)"/g)].map(m => m[1])
-  expect(links.at(-1)).toBe('/apps')
-  expect(links.filter(href => href === '/apps')).toHaveLength(1)
+  expect(links.at(-1)).toBe('https://leph.dev/apps')
+  expect(links.filter(href => href === 'https://leph.dev/apps')).toHaveLength(1)
   expect(html).toContain('My apps')
   expect(html).toContain('Ứng dụng của tôi')
 })

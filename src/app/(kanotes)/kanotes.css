@@ -317,17 +317,6 @@ html[data-kanotes-lang='vi'] .k-en {
 .kanotes .k-store--center {
   align-items: center;
 }
-.kanotes .k-soon {
-  display: inline-flex;
-  align-items: center;
-  gap: 0.45rem;
-  padding: 0.3rem 0.85rem;
-  border-radius: 999px;
-  background-color: var(--k-yuzu);
-  color: var(--k-on-yuzu);
-  font-size: 0.9rem;
-  font-weight: 800;
-}
 .kanotes .k-play {
   display: inline-flex;
   align-items: center;
@@ -338,9 +327,11 @@ html[data-kanotes-lang='vi'] .k-en {
   color: var(--k-bg);
   font-size: 1.05rem;
   font-weight: 800;
-  opacity: 0.5;
-  cursor: not-allowed;
-  user-select: none;
+  text-decoration: none;
+  transition: transform 0.15s ease;
+}
+.kanotes .k-play:hover {
+  transform: translateY(-2px);
 }
 
 /* ---------- message → calendar ---------- */

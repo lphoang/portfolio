@@ -5,17 +5,14 @@ import { T } from './T'
 export const APK_URL =
   'https://github.com/lphoang/kanotes/releases/latest/download/kanotes.apk'
 
-/**
- * Kanotes isn't on Google Play yet: "Coming soon" sits above a Play button that
- * goes nowhere, and the APK can be downloaded meanwhile.
- */
+export const PLAY_URL =
+  'https://play.google.com/store/apps/details?id=app.kanotes'
+
+/** The Google Play button, with the APK download for phones without Google Play. */
 export function StoreBadge({ center = false }: { center?: boolean }) {
   return (
     <div className={center ? 'k-store k-store--center' : 'k-store'}>
-      <span className="k-soon">
-        <T vi="Sắp ra mắt" en="Coming soon" />
-      </span>
-      <span className="k-play" aria-disabled="true">
+      <a className="k-play" href={PLAY_URL}>
         <svg viewBox="0 0 24 24" width={22} height={22} aria-hidden="true">
           <path
             fill="currentColor"
@@ -23,7 +20,7 @@ export function StoreBadge({ center = false }: { center?: boolean }) {
           />
         </svg>
         <T vi="Tải trên Google Play" en="Get it on Google Play" />
-      </span>
+      </a>
       <a className="k-apk" href={APK_URL} download>
         <svg
           viewBox="0 0 24 24"

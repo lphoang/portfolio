@@ -6,7 +6,8 @@ import { T } from '@/components/kanotes/T'
 
 export const metadata: Metadata = {
   title: { absolute: 'Kanotes privacy policy' },
-  description: 'What Kanotes reads, where it goes, and what is kept.'
+  description: 'What Kanotes reads, where it goes, and what is kept.',
+  alternates: { canonical: 'https://kanotes.leph.dev/privacy' }
 }
 
 // The same text as screennote/docs/store/privacy-policy.md, which Google Play links to here.
